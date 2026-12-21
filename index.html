@@ -74,6 +74,13 @@
       .profile { max-width: 30rem; }
     }
 
+    /* Some phones use a wide layout viewport when showing the desktop site. */
+    @media (pointer: coarse) and (orientation: portrait) and (40rem < width <= 64rem) {
+      :root { font-size: clamp(1rem, 4.1vw, 2.625rem); }
+      body { padding-inline: 2vw; }
+      .profile { max-width: none; }
+    }
+
     .banner {
       position: relative;
       display: flex;
@@ -137,8 +144,8 @@
     .theme-toggle {
       position: relative;
       display: grid;
-      width: 44px;
-      height: 44px;
+      width: 2.75rem;
+      height: 2.75rem;
       padding: 0;
       place-items: center;
       border: 1px solid var(--border);
@@ -210,7 +217,7 @@
     .download {
       display: flex;
       width: 100%;
-      min-height: 48px;
+      min-height: 3rem;
       justify-content: center;
       align-items: center;
       gap: .65rem;
